@@ -1,4 +1,4 @@
-package test.java.woodspring.springalpha;
+package woodspring.springalpha;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
